@@ -2414,8 +2414,9 @@ Jose Diego Bautista Rivera comunicó el reparto del Sprint 4 el 18 de noviembre 
 |---|---|---|---|---|
 | Hardware, Performance Report e integración final del informe | Jose Diego Bautista Rivera | `Gogotes17` | Líder de aspecto | Pruebas del Sensor Node en protoboard, sin red y enlazado con Edge. |
 | Despliegue, versiones e informe | Pedro Omar Lecca Villalobos | `leccapedro` | Líder de aspecto | Core en Render con PostgreSQL en Neon, Web en GitHub Pages contra ese Core, Landing con enlaces a la Web y al APK, publicación del APK, repositorios públicos, ramas protegidas, tags y Anexos. |
-| Pruebas de Mobile y validación | Sandro Dinklange Arevalo | `Sandro0406` | Colaborador | [COMPLETAR: TS12, entrevistas y videos] |
-| [COMPLETAR: resto del equipo] | | | | |
+| Pruebas de Mobile y validación | Sandro Dinklange Arevalo | `Sandro0406` | Colaborador | TS12 asignada; sin commits en el Sprint al 28/11. |
+
+Camilla Espinoza, Diego Seijas Vasquez, Karito Dianeth Medina Chocce y Jhoan Darner Janampa Gutierrez no registran commits en los repositorios del 14 al 28 de noviembre.
 
 #### 6.2.4.3. Sprint Backlog 4
 
