@@ -44,7 +44,8 @@
 | 1.3 | 11/11/2026 | Jose Bautista | Student Outcome del avance AV2 de Jose Bautista |
 | 1.4 | 12/11/2026 | Diego Seijas | Student Outcome del avance AV2 de Diego Seijas (capa de datos de Mobile del Sprint 3) |
 | 1.5 | 18/11/2026 | Pedro Lecca | Despliegue público, flujo de ramas del informe, Anexos y tags SemVer |
-| 1.6 (borrador) | 24/11/2026 | — | Evidencia de despliegue público y simulación del nodo para TB2 |
+| 1.6 | 24/11/2026 | Pedro Lecca | Evidencia de despliegue público y simulación del nodo para TB2 |
+| 1.7 (borrador) | 28/11/2026 | Pedro Lecca | Sprint 4 en el Capítulo VI (6.2.4) |
 
 ## Project Report Collaboration Insights
 
