@@ -2417,7 +2417,7 @@ El Sprint 4 es el último del proyecto. Va del 14 al 30 de noviembre de 2026, en
 
 #### 6.2.4.3. Sprint Backlog 4
 
-El Sprint 4 retoma las historias del Sprint 3 que dependían del hardware o quedaron abiertas. El trabajo de despliegue no tiene historia propia en el Product Backlog y se registra como tareas de entrega.
+El Sprint 4 retoma las historias del Sprint 3 que dependían del hardware o quedaron abiertas. El trabajo de despliegue no tiene historia propia en el Product Backlog y se registra como tareas de entrega. En Jira, TS01, TS10 y TS11 se cerraron dentro del Sprint 3 (completado el 28/11) y sus subtareas físicas se agregaron a esas historias; el Sprint 4 de Jira contiene TS12. Jira no tiene el campo de estimación original, por lo que las horas solo figuran en este informe.
 
 | Historia | Alcance del Sprint | Responsable técnico | Puntos | Estado al 28/11 |
 |---|---|---|---:|---|
