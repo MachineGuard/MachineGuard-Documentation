@@ -2393,15 +2393,17 @@ El Sprint 4 es el último del proyecto. Va del 14 al 30 de noviembre de 2026, en
 
 #### 6.2.4.1. Sprint Planning 4
 
+Jose Diego Bautista Rivera comunicó el reparto del Sprint 4 el 18 de noviembre de 2026 por el grupo de WhatsApp del equipo.
+
 | Campo | Registro |
 |---|---|
 | Sprint | Sprint 4 |
 | Fechas | 2026-11-14 al 2026-11-30 |
-| Fecha, hora y lugar | [COMPLETAR: fecha, hora y medio de la reunión] |
-| Preparado por | [COMPLETAR] |
-| Asistentes | [COMPLETAR: integrantes presentes] |
+| Fecha, hora y lugar | 2026-11-18, por el grupo de WhatsApp del equipo; no se celebró reunión formal. |
+| Preparado por | Jose Diego Bautista Rivera |
+| Asistentes | No aplica; no se celebró reunión formal. |
 | Revisión del Sprint anterior | AV2 (13/11), con nota referencial de 14/20. La evaluación docente señaló la falta de despliegue público, el hardware sin probar (TS10, TS11), las pruebas de interfaz de Mobile pendientes (TS12), el trabajo de código concentrado en un integrante, la ausencia de Sprint Planning formal y retrospectiva, los repositorios privados, las ramas sin proteger, la falta de tags y los Anexos vacíos. |
-| Retrospectiva del Sprint anterior | [COMPLETAR: qué funcionó, qué mejorar y acuerdos] |
+| Retrospectiva del Sprint anterior | No se realizó. |
 | Objetivo del Sprint | Publicar Core, Web, Landing y el APK; probar el Sensor Node físico con Edge y Core; y completar el informe, las entrevistas y los videos para TB2. |
 | Capacidad planificada | 16 Story Points |
 | Suma de Story Points | 16 |
