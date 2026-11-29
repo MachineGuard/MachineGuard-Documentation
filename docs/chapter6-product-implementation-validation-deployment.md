@@ -2530,12 +2530,14 @@ Los demás integrantes no registran commits en este periodo. El 29/11, fuera de 
 
 **Retrospectiva del Sprint 4**
 
+Como en la planificación, no se celebró una reunión formal. Diego Seijas Vasquez redactó esta retrospectiva el 29/11/2026 a partir del registro del Sprint (commits, Jira, el reparto del 18/11 en el grupo de WhatsApp y la evaluación de AV2), y queda pendiente de validación por el equipo.
+
 | Campo | Registro |
 |---|---|
-| Fecha y asistentes | [COMPLETAR] |
-| Qué funcionó | [COMPLETAR] |
-| Qué mejorar | [COMPLETAR] |
-| Acuerdos | [COMPLETAR] |
+| Fecha y asistentes | 2026-11-29. Redacción asíncrona de Diego Seijas Vasquez sobre el registro del Sprint; sin reunión formal ni lista de asistentes. |
+| Qué funcionó | Se atendieron con entregables verificables la mayoría de las observaciones de AV2: Core publicado en Render, Web y Landing en GitHub Pages, APK en GitHub Releases, repositorios públicos, ramas protegidas, tags SemVer y Anexos completos. El Sensor Node físico se probó sin red y enlazado con Edge, con su evidencia en `machineguard-embedded`. El reparto escrito del 18/11, con un responsable por tarea, dejó claro qué le tocaba a cada integrante. Trabajar el informe en ramas cortas desde `develop` permitió integrar los aportes uno por uno. |
+| Qué mejorar | El trabajo siguió concentrado: al 28/11 solo dos integrantes registraban commits, la misma observación que hizo el docente en AV2, y el resto de aportes quedó para el último día. TS12 se asignó el 10/11 y seguía en To Do al 28/11; se entregó el 29/11 tomada por otro integrante. No hubo reunión de planificación ni de retrospectiva, también observado en AV2. Al 28/11 las lecturas del nodo físico aún no llegaban a Core y la comparación con un termómetro de referencia seguía pendiente. Jira registra el inicio real del Sprint el 28/11 y las horas se estimaron después, por lo que el tablero no reflejó el avance durante el Sprint. |
+| Acuerdos | Propuestos para validar con el equipo, aplicables al cierre de TB2 y a proyectos futuros: (1) fijar una fecha intermedia por tarea y revisar el avance a mitad del Sprint; (2) avisar en el grupo cuando una tarea está bloqueada para reasignarla antes de la última semana; (3) registrar los aportes fuera de Git (entrevistas, videos, pruebas) en el momento en que se hacen; (4) mover las tarjetas de Jira al cambiar el estado de cada tarea. |
 
 ## 6.3. Validation Interviews
 
