@@ -2415,6 +2415,7 @@ Jose Diego Bautista Rivera comunicó el reparto del Sprint 4 el 18 de noviembre 
 | Hardware, Performance Report e integración final del informe | Jose Diego Bautista Rivera | `Gogotes17` | Líder de aspecto | Pruebas del Sensor Node en protoboard, sin red y enlazado con Edge. |
 | Despliegue, versiones e informe | Pedro Omar Lecca Villalobos | `leccapedro` | Líder de aspecto | Core en Render con PostgreSQL en Neon, Web en GitHub Pages contra ese Core, Landing con enlaces a la Web y al APK, publicación del APK, repositorios públicos, ramas protegidas, tags y Anexos. |
 | Pruebas de Mobile y validación | Sandro Dinklange Arevalo | `Sandro0406` | Colaborador | TS12 asignada; sin commits en el Sprint al 28/11. |
+| Prueba de interfaz de Mobile (TS12) | Diego Seijas Vasquez | `NotSeijas` | Colaborador | Prueba instrumentada del flujo de login a alertas, entregada el 29/11. |
 
 Camilla Espinoza, Diego Seijas Vasquez, Karito Dianeth Medina Chocce y Jhoan Darner Janampa Gutierrez no registran commits en los repositorios del 14 al 28 de noviembre.
 
@@ -2446,7 +2447,7 @@ Como en el Sprint 3, las horas se estimaron después a partir del alcance de cad
 | SCRUM-43 (TS11) | Enlazar el nodo con Edge por Wi-Fi en una red dedicada | Jose Diego Bautista Rivera | 4 | 24/11 | 26/11 | Done |
 | SCRUM-43 (TS11) | Llevar las lecturas del nodo físico hasta Core | Jose Diego Bautista Rivera | 3 | 28/11 | — | In Process |
 | SCRUM-23 (TS01) | Comparar el DHT22 con un termómetro de referencia | Jose Diego Bautista Rivera | 2 | 28/11 | — | To Do |
-| SCRUM-41 (TS12) | Pruebas de interfaz del flujo de login a alertas | Sandro Dinklange Arevalo | 8 | 10/11 | — | To Do |
+| SCRUM-41 (TS12) | Pruebas de interfaz del flujo de login a alertas | Diego Seijas Vasquez | 8 | 29/11 | 29/11 | Done |
 | Entrega TB2 | Registrar el Sprint 4 en el informe | Pedro Omar Lecca Villalobos | 3 | 28/11 | 28/11 | Done |
 | **Total** | **12 tareas** | | **47** | | | |
 
@@ -2469,6 +2470,7 @@ La notificación dirigida por SMS o WhatsApp (US04, escenario 2) y el escalamien
 | `machineguard-embedded` | `0c70048` | Jose Diego Bautista | 24/11 | `docs(hardware): record first physical bench test without network` |
 | `machineguard-embedded` | `164fc2a` | Jose Diego Bautista | 26/11 | `docs(hardware): record physical node link with Edge on a dedicated bench network` |
 | `machineguard-embedded` | `4532890` | Jose Diego Bautista | 26/11 | `docs(hardware): add photo of the physical node linked to Edge` |
+| `machineguard-mobile` | `f231860` | Diego Seijas | 29/11 | `test(ui): add login to alerts flow test (TS12)` |
 
 El 18/11 se crearon los tags `v0.3.0` en Core, Web, Mobile y Landing, y `v0.3.0` y `v0.3.1` en el informe. Edge y Embedded conservan su `v0.3.0` del 07/11. El firmware no cambió en este Sprint: el nodo físico usa el mismo código probado en simulación.
 
@@ -2479,7 +2481,8 @@ El 18/11 se crearon los tags `v0.3.0` en Core, Web, Mobile y Landing, y `v0.3.0`
 | Sensor Node sin red (24/11) | Lecturas del DHT22, cuatro LEDs y pulsador correctos con el firmware. El buzzer no se conectó. [Banco físico](https://github.com/MachineGuard/machineguard-embedded/blob/develop/docs/banco-fisico.md) |
 | Sensor Node con Edge (26/11) | Nodo `ESP32-BANCO-01` en línea en Edge; una lectura calibrada cada 10 s, guardada localmente y pendiente de entrega porque no había Core configurado. |
 | Solicitud de piloto en producción (24/11) | Core respondió `202 Accepted` y el reenvío con el mismo correo devolvió la solicitud existente (6.2.3.8). |
-| Mobile | Sin cambios de código desde AV2; la CI del tag `v0.3.0` construyó el APK publicado. TS12 sigue pendiente. |
+| Mobile | Sin cambios de código de la aplicación desde AV2; la CI del tag `v0.3.0` construyó el APK publicado. |
+| Prueba de interfaz de Mobile, TS12 (29/11) | `LoginToAlertsFlowTest`: 2 de 2 pruebas aprobadas en un emulador Pixel 7 con Android 16 (API 36). La prueba abre la app real contra un servidor simulado en el dispositivo: con credenciales válidas llega al dashboard y a la alerta de severidad alta de la zona; con credenciales incorrectas sigue en el login y muestra el error. No se ejecutó contra el Core publicado. Se ejecuta con `./gradlew connectedDebugAndroidTest -PapiBaseUrl=http://localhost:8089`; la CI de Mobile no la corre porque requiere un emulador. |
 
 [COMPLETAR: resultado de la prueba Edge→Core con el nodo físico y de la comparación con el termómetro]
 
@@ -2523,7 +2526,7 @@ Commits por integrante y repositorio del 14 al 28 de noviembre de 2026, en `deve
 | Pedro Omar Lecca Villalobos | 1 | — | 2 | — | 1 | 2 | 11 | 17 |
 | Jose Diego Bautista Rivera | — | — | — | 3 | — | — | — | 3 |
 
-Los demás integrantes no registran commits en este periodo. [COMPLETAR: aportes fuera de Git, como entrevistas, videos o pruebas]
+Los demás integrantes no registran commits en este periodo. El 29/11, fuera de ese corte, Diego Seijas Vasquez entregó la prueba de interfaz de TS12 en `machineguard-mobile` (rama `test/ui-login-alerts-flow`, commit `f231860`). [COMPLETAR: aportes fuera de Git, como entrevistas, videos o pruebas]
 
 **Retrospectiva del Sprint 4**
 
