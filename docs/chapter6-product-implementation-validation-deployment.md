@@ -2450,7 +2450,9 @@ Como en el Sprint 3, las horas se estimaron después a partir del alcance de cad
 | Entrega TB2 | Registrar el Sprint 4 en el informe | Pedro Omar Lecca Villalobos | 3 | 28/11 | 28/11 | Done |
 | **Total** | **12 tareas** | | **47** | | | |
 
-[COMPLETAR: captura del Sprint 4 en Jira]
+![Backlog de Jira con el Sprint 4 activo](../assets/img/chapter-6/sprint-4/jira-sprint4-backlog.png)
+
+*Figura. Backlog de Jira con el Sprint 4 activo, su objetivo y US06 pendiente en el Product Backlog. Jira registra como inicio real el 28/11, fecha en que se cerró el Sprint 3 en el tablero.*
 
 La notificación dirigida por SMS o WhatsApp (US04, escenario 2) y el escalamiento de alertas no reconocidas (US06, 5 SP) no forman parte del incremento. Su implementación requiere definir los destinatarios por zona, el canal, el tiempo máximo antes de escalar y el costo del proveedor de mensajería, criterios que el equipo no fijó durante el proyecto. Las alertas se consultan en la Web y en la aplicación móvil, y el servicio externo integrado es ThingSpeak, al que Edge publica las lecturas. US06 permanece en el Product Backlog, fuera del Sprint 4. En consecuencia, la Hipótesis 3 se valida en la visualización de alertas y no en su notificación.
 
@@ -2484,6 +2486,23 @@ El 18/11 se crearon los tags `v0.3.0` en Core, Web, Mobile y Landing, y `v0.3.0`
 #### 6.2.4.6. Execution Evidence for Sprint Review
 
 Las capturas del nodo enlazado con Edge y de la solicitud de piloto en producción están en 6.2.3.6 y 6.2.3.8.
+
+El 29 de noviembre de 2026 se recorrió la versión publicada: la Landing en GitHub Pages y la Web conectada a Core en Render. Las lecturas son sintéticas. Se enviaron al endpoint de ingesta del gateway (`POST /api/v1/measurements/batch`) con una credencial de gateway emitida por el administrador de la organización demo, el mismo camino que usa Edge. Almacén seco B recibió valores dentro de rango y Cámara fría A superó su límite de 8 °C.
+
+| | |
+|:---:|:---:|
+| ![Landing publicada](../assets/img/chapter-6/sprint-4/landing-01-hero.png) | ![Formulario de solicitud de piloto](../assets/img/chapter-6/sprint-4/landing-05-piloto.png) |
+| *Figura. Landing publicada en GitHub Pages.* | *Figura. Formulario de solicitud de piloto, con Términos y Privacidad.* |
+| ![Panel ambiental con una zona normal y otra fuera de rango](../assets/img/chapter-6/sprint-4/web-01-dashboard.png) | ![Detalle de Cámara fría A](../assets/img/chapter-6/sprint-4/web-02-zona-detalle.png) |
+| *Figura. Panel ambiental: Almacén seco B normal, Cámara fría A fuera de rango y 3 de 3 nodos activos.* | *Figura. Detalle de Cámara fría A con la última lectura, el rango seguro y sus nodos.* |
+| ![Listado de alertas](../assets/img/chapter-6/sprint-4/web-03-alertas.png) | ![Incidente abierto](../assets/img/chapter-6/sprint-4/web-04-incidente-abierto.png) |
+| *Figura. Alertas por zona y estado.* | *Figura. Incidente abierto: no se puede resolver mientras la zona siga fuera de rango.* |
+| ![Incidente resuelto con su línea de tiempo](../assets/img/chapter-6/sprint-4/web-05-incidente-resuelto.png) | ![Historial de mediciones](../assets/img/chapter-6/sprint-4/web-06-historial.png) |
+| *Figura. Incidente resuelto: alerta, reconocimiento, acción correctiva y resolución, cada uno con su hora.* | *Figura. Historial de mediciones de Cámara fría A del 29/11.* |
+
+![Reportes de excursiones](../assets/img/chapter-6/sprint-4/web-07-reportes.png)
+
+*Figura. Reportes: excursión en curso de Cámara fría A con su pico y su límite.*
 
 [COMPLETAR: captura de las lecturas del nodo físico en la Web o en Mobile, y enlace al video de navegación]
 
