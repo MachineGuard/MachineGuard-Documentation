@@ -2452,7 +2452,7 @@ Como en el Sprint 3, las horas se estimaron después a partir del alcance de cad
 
 [COMPLETAR: captura del Sprint 4 en Jira]
 
-Decisiones pendientes del equipo: la notificación por SMS/WhatsApp y el escalamiento (US04 escenario 2, US06), aplazados desde el Sprint 3, siguen sin implementar. [COMPLETAR: implementarlos o justificar el aplazamiento]
+La notificación dirigida por SMS o WhatsApp (US04, escenario 2) y el escalamiento de alertas no reconocidas (US06, 5 SP) no forman parte del incremento. Su implementación requiere definir los destinatarios por zona, el canal, el tiempo máximo antes de escalar y el costo del proveedor de mensajería, criterios que el equipo no fijó durante el proyecto. Las alertas se consultan en la Web y en la aplicación móvil, y el servicio externo integrado es ThingSpeak, al que Edge publica las lecturas. US06 permanece en el Product Backlog, fuera del Sprint 4. En consecuencia, la Hipótesis 3 se valida en la visualización de alertas y no en su notificación.
 
 #### 6.2.4.4. Development Evidence for Sprint Review
 
@@ -2609,6 +2609,8 @@ Preguntas principales:
 <br><br>
 
 **Link de las entrevistas:** [Entrevistas de validación MachineGuard](https://drive.google.com/file/d/1EYZ_WXwRtM_y5QOnGHrQimO58jXzuP0h/view?usp=sharing)
+
+Se registraron dos entrevistas por segmento. No se realizaron entrevistas adicionales antes de TB2, por lo que la muestra queda por debajo del rango de tres a cinco por segmento indicado en los lineamientos y sus hallazgos se consideran indicativos.
 
 ### 6.3.3. Evaluaciones según heurísticas
 
