@@ -2445,7 +2445,7 @@ Como en el Sprint 3, las horas se estimaron después a partir del alcance de cad
 | Entrega TB2 | Verificar la solicitud de piloto en producción y mejorar el aviso de envío | Pedro Omar Lecca Villalobos | 3 | 24/11 | 24/11 | Done |
 | SCRUM-23 (TS01) / SCRUM-42 (TS10) | Montar el nodo en protoboard y validar lecturas, LEDs y pulsador sin red | Jose Diego Bautista Rivera | 4 | 14/11 | 24/11 | Done |
 | SCRUM-43 (TS11) | Enlazar el nodo con Edge por Wi-Fi en una red dedicada | Jose Diego Bautista Rivera | 4 | 24/11 | 26/11 | Done |
-| SCRUM-43 (TS11) | Llevar las lecturas del nodo físico hasta Core | Jose Diego Bautista Rivera | 3 | 28/11 | — | In Process |
+| SCRUM-43 (TS11) | Llevar las lecturas del nodo físico hasta Core | Jose Diego Bautista Rivera | 3 | 28/11 | 29/11 | Done |
 | SCRUM-23 (TS01) | Comparar el DHT22 con un termómetro de referencia | Jose Diego Bautista Rivera | 2 | 28/11 | — | To Do |
 | SCRUM-41 (TS12) | Pruebas de interfaz del flujo de login a alertas | Diego Seijas Vasquez | 8 | 29/11 | 29/11 | Done |
 | Entrega TB2 | Registrar el Sprint 4 en el informe | Pedro Omar Lecca Villalobos | 3 | 28/11 | 28/11 | Done |
@@ -2471,6 +2471,7 @@ La notificación dirigida por SMS o WhatsApp (US04, escenario 2) y el escalamien
 | `machineguard-embedded` | `164fc2a` | Jose Diego Bautista | 26/11 | `docs(hardware): record physical node link with Edge on a dedicated bench network` |
 | `machineguard-embedded` | `4532890` | Jose Diego Bautista | 26/11 | `docs(hardware): add photo of the physical node linked to Edge` |
 | `machineguard-mobile` | `f231860` | Diego Seijas | 29/11 | `test(ui): add login to alerts flow test (TS12)` |
+| `machineguard-embedded` | `d753b6c` | Jose Diego Bautista | 29/11 | `docs(hardware): record physical node delivery to Core through Edge` |
 
 El 18/11 se crearon los tags `v0.3.0` en Core, Web, Mobile y Landing, y `v0.3.0` y `v0.3.1` en el informe. Edge y Embedded conservan su `v0.3.0` del 07/11. El firmware no cambió en este Sprint: el nodo físico usa el mismo código probado en simulación.
 
@@ -2483,8 +2484,8 @@ El 18/11 se crearon los tags `v0.3.0` en Core, Web, Mobile y Landing, y `v0.3.0`
 | Solicitud de piloto en producción (24/11) | Core respondió `202 Accepted` y el reenvío con el mismo correo devolvió la solicitud existente (6.2.3.8). |
 | Mobile | Sin cambios de código de la aplicación desde AV2; la CI del tag `v0.3.0` construyó el APK publicado. |
 | Prueba de interfaz de Mobile, TS12 (29/11) | `LoginToAlertsFlowTest`: 2 de 2 pruebas aprobadas en un emulador Pixel 7 con Android 16 (API 36). La prueba abre la app real contra un servidor simulado en el dispositivo: con credenciales válidas llega al dashboard y a la alerta de severidad alta de la zona; con credenciales incorrectas sigue en el login y muestra el error. No se ejecutó contra el Core publicado. Se ejecuta con `./gradlew connectedDebugAndroidTest -PapiBaseUrl=http://localhost:8089`; la CI de Mobile no la corre porque requiere un emulador. |
-
-[COMPLETAR: resultado de la prueba Edge→Core con el nodo físico y de la comparación con el termómetro]
+| Sensor Node hasta Core (29/11) | Edge entregó a Core en Render las lecturas de `ESP32-BANCO-01` con una credencial de gateway emitida por el administrador de la organización demo. En la base de datos de Core se verificaron, por variable, las 41 lecturas del 26/11 con su hora original y 117 de la prueba al corte de las 21:43, sin duplicados ni pérdidas en Edge. [Entrega a Core](https://github.com/MachineGuard/machineguard-embedded/blob/develop/docs/banco-fisico.md#entrega-a-core) |
+| Limitaciones de la prueba física | El nodo estuvo encendido antes que Edge: descartó 131 lecturas por llenar su cola en memoria, y 60 lecturas en cola recibieron la hora de llegada a Edge porque el nodo no tiene NTP. El DHT22 no se comparó con un termómetro de referencia porque no había uno disponible. |
 
 #### 6.2.4.6. Execution Evidence for Sprint Review
 
@@ -2507,7 +2508,16 @@ El 29 de noviembre de 2026 se recorrió la versión publicada: la Landing en Git
 
 *Figura. Reportes: excursión en curso de Cámara fría A con su pico y su límite.*
 
-[COMPLETAR: captura de las lecturas del nodo físico en la Web o en Mobile, y enlace al video de navegación]
+Ese mismo día, el Sensor Node físico envió sus lecturas a través de Edge y la Web publicada las mostró en la zona Muelle de carga, punto Banco físico. Estas lecturas son reales: unos 30,5–30,9 °C y 72–76 % de humedad relativa en el banco de pruebas.
+
+| | |
+|:---:|:---:|
+| ![Sensor Node físico durante la entrega a Core](../assets/img/chapter-6/sprint-4/nodo-fisico-core.jpg) | ![Panel con Muelle de carga recibiendo lecturas del nodo físico](../assets/img/chapter-6/sprint-4/web-08-nodo-panel.png) |
+| *Figura. Sensor Node en protoboard durante la entrega a Core, 29/11/2026.* | *Figura. Panel ambiental: Muelle de carga en estado normal con la lectura del nodo físico, 1 nodo en línea.* |
+| ![Detalle de Muelle de carga](../assets/img/chapter-6/sprint-4/web-09-nodo-detalle.png) | ![Historial de mediciones del nodo físico](../assets/img/chapter-6/sprint-4/web-10-nodo-historial.png) |
+| *Figura. Detalle de Muelle de carga: hora de captura y de recepción de la última lectura.* | *Figura. Historial de Muelle de carga del 29/11 de 21:30 a 21:50: 312 mediciones del punto Banco físico.* |
+
+[COMPLETAR: enlace al video de navegación]
 
 #### 6.2.4.7. Services Documentation Evidence for Sprint Review
 
