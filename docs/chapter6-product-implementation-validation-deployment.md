@@ -2415,8 +2415,9 @@ Jose Diego Bautista Rivera comunicó el reparto del Sprint 4 el 18 de noviembre 
 | Hardware, Performance Report e integración final del informe | Jose Diego Bautista Rivera | `Gogotes17` | Líder de aspecto | Pruebas del Sensor Node en protoboard, sin red y enlazado con Edge. |
 | Despliegue, versiones e informe | Pedro Omar Lecca Villalobos | `leccapedro` | Líder de aspecto | Core en Render con PostgreSQL en Neon, Web en GitHub Pages contra ese Core, Landing con enlaces a la Web y al APK, publicación del APK, repositorios públicos, ramas protegidas, tags y Anexos. |
 | Pruebas de Mobile y validación | Sandro Dinklange Arevalo | `Sandro0406` | Colaborador | TS12 asignada; sin commits en el Sprint al 28/11. |
+| Landing Page para TB2 | Camilla Espinoza Vivas | `c7leo` | Colaborador | Portadas e integración bajo demanda de los videos de producto y equipo en YouTube, y sección de redes sociales en el footer. |
 
-Camilla Espinoza, Diego Seijas Vasquez, Karito Dianeth Medina Chocce y Jhoan Darner Janampa Gutierrez no registran commits en los repositorios del 14 al 28 de noviembre.
+Diego Seijas Vasquez, Karito Dianeth Medina Chocce y Jhoan Darner Janampa Gutierrez no registran commits en los repositorios del 14 al 28 de noviembre.
 
 #### 6.2.4.3. Sprint Backlog 4
 
@@ -2448,7 +2449,10 @@ Como en el Sprint 3, las horas se estimaron después a partir del alcance de cad
 | SCRUM-23 (TS01) | Comparar el DHT22 con un termómetro de referencia | Jose Diego Bautista Rivera | 2 | 28/11 | — | To Do |
 | SCRUM-41 (TS12) | Pruebas de interfaz del flujo de login a alertas | Sandro Dinklange Arevalo | 8 | 10/11 | — | To Do |
 | Entrega TB2 | Registrar el Sprint 4 en el informe | Pedro Omar Lecca Villalobos | 3 | 28/11 | 28/11 | Done |
-| **Total** | **12 tareas** | | **47** | | | |
+| Entrega TB2 | Incorporar portadas, reproductores de video bajo demanda y sección de redes sociales en la Landing | Camilla Espinoza Vivas | — | — | 29/11 | Done |
+| **Total** | **13 tareas** | | **47** | | | |
+
+Las 47 horas corresponden a las tareas con estimación registrada; la tarea de Landing del 29/11 no tiene estimación registrada.
 
 ![Backlog de Jira con el Sprint 4 activo](../assets/img/chapter-6/sprint-4/jira-sprint4-backlog.png)
 
@@ -2465,6 +2469,8 @@ La notificación dirigida por SMS o WhatsApp (US04, escenario 2) y el escalamien
 | `machineguard-web` | `ef7d3a9` | Pedro Lecca | 18/11 | `fix(ci): quote Pages API URL step` |
 | `MachineGuard-LandingPage` | `f0aa2db` | Pedro Lecca | 18/11 | `feat(landing): link web and Android apps and send pilot requests to Core` |
 | `MachineGuard-LandingPage` | `e89e6ea` | Pedro Lecca | 24/11 | `fix(pilot): improve submission feedback` |
+| `MachineGuard-LandingPage` | `d7b06b8` | Camilla Espinoza (`C7leo`) | 29/11 | `feat(landing): add video covers and social media section` |
+| `MachineGuard-LandingPage` | `af22eeb` | Camilla Espinoza (`C7leo`) | 29/11 | `feat(landing): integrate About-the-Product and About-the-Team videos` |
 | `machineguard-mobile` | `96f03dc` | Pedro Lecca | 18/11 | `ci: publish APK release on version tags` |
 | `machineguard-embedded` | `0c70048` | Jose Diego Bautista | 24/11 | `docs(hardware): record first physical bench test without network` |
 | `machineguard-embedded` | `164fc2a` | Jose Diego Bautista | 26/11 | `docs(hardware): record physical node link with Edge on a dedicated bench network` |
@@ -2480,6 +2486,7 @@ El 18/11 se crearon los tags `v0.3.0` en Core, Web, Mobile y Landing, y `v0.3.0`
 | Sensor Node con Edge (26/11) | Nodo `ESP32-BANCO-01` en línea en Edge; una lectura calibrada cada 10 s, guardada localmente y pendiente de entrega porque no había Core configurado. |
 | Solicitud de piloto en producción (24/11) | Core respondió `202 Accepted` y el reenvío con el mismo correo devolvió la solicitud existente (6.2.3.8). |
 | Mobile | Sin cambios de código desde AV2; la CI del tag `v0.3.0` construyó el APK publicado. TS12 sigue pendiente. |
+| Landing, mejoras para TB2 (29/11) | Las 16 pruebas existentes de calculadora y solicitud de piloto pasaron con `node --test tests/*.test.js`. En Chrome headless cargaron ambas portadas, no se solicitaron recursos de YouTube antes del clic y cada interacción creó su iframe sin cambiar el tamaño del contenedor. Se comprobaron las etiquetas en español y los títulos en inglés. La fachada de equipo conservó la proporción 16:9 en anchos de 1440, 768 y 375 px. Las capturas de 6.2.4.6 muestran ambos reproductores con contenido de YouTube; la de producto muestra el video en 0:06 y la de equipo en 0:00. |
 
 [COMPLETAR: resultado de la prueba Edge→Core con el nodo físico y de la comparación con el termómetro]
 
@@ -2504,6 +2511,19 @@ El 29 de noviembre de 2026 se recorrió la versión publicada: la Landing en Git
 
 *Figura. Reportes: excursión en curso de Cámara fría A con su pico y su límite.*
 
+La Landing incorpora los enlaces definitivos de YouTube para [About-the-Product](https://youtu.be/7YWSDtgRXCE) y [About-the-Team](https://youtu.be/EZKFaaHq1M0). Las siguientes capturas muestran los reproductores integrados en sus secciones.
+
+| | |
+|:---:|:---:|
+| ![About-the-Product](../assets/img/chapter-6/landing/about-the-product.png) | ![About-the-Team](../assets/img/chapter-6/landing/about-the-team.png) |
+| *Figura. Video About-the-Product integrado en la Landing Page mediante el reproductor de YouTube.* | *Figura. Video About-the-Team integrado en la sección de presentación del equipo.* |
+
+![Footer de la Landing Page](../assets/img/chapter-6/landing/footer.png)
+
+*Figura. Footer de la Landing Page con los iconos de redes sociales, los enlaces legales y el selector de idioma.*
+
+[COMPLETAR: capturas de las portadas iniciales en la rama de Landing]
+
 [COMPLETAR: captura de las lecturas del nodo físico en la Web o en Mobile, y enlace al video de navegación]
 
 #### 6.2.4.7. Services Documentation Evidence for Sprint Review
@@ -2522,6 +2542,7 @@ Commits por integrante y repositorio del 14 al 28 de noviembre de 2026, en `deve
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
 | Pedro Omar Lecca Villalobos | 1 | — | 2 | — | 1 | 2 | 11 | 17 |
 | Jose Diego Bautista Rivera | — | — | — | 3 | — | — | — | 3 |
+| Camilla Espinoza Vivas (TB2, fuera de corte) | — | — | — | — | — | 2 | 2 | 4 |
 
 Los demás integrantes no registran commits en este periodo. [COMPLETAR: aportes fuera de Git, como entrevistas, videos o pruebas]
 
