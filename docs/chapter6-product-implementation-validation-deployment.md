@@ -2387,6 +2387,168 @@ En `machineguard-web`, que es público, GitHub Insights muestra los commits sema
 
 La capa de datos de Mobile se entregó con interfaces de repositorio para que las pantallas avanzaran en paralelo. Al integrar, el login y las pantallas usaban datos simulados y una sesión propia; se conectaron a la capa de datos común, conservando los commits de cada integrante. Las decisiones pendientes de alcance se resolvieron por el grupo del equipo y se registran en 6.2.3.3.
 
+### 6.2.4. Sprint 4
+
+El Sprint 4 es el último del proyecto. Va del 14 al 30 de noviembre de 2026, entre AV2 y TB2. Las secciones del Sprint 3 conservan el estado al 11/11; lo hecho después se registra aquí.
+
+#### 6.2.4.1. Sprint Planning 4
+
+Jose Diego Bautista Rivera comunicó el reparto del Sprint 4 el 18 de noviembre de 2026 por el grupo de WhatsApp del equipo.
+
+| Campo | Registro |
+|---|---|
+| Sprint | Sprint 4 |
+| Fechas | 2026-11-14 al 2026-11-30 |
+| Fecha, hora y lugar | 2026-11-18, por el grupo de WhatsApp del equipo; no se celebró reunión formal. |
+| Preparado por | Jose Diego Bautista Rivera |
+| Asistentes | No aplica; no se celebró reunión formal. |
+| Revisión del Sprint anterior | AV2 (13/11), con nota referencial de 14/20. La evaluación docente señaló la falta de despliegue público, el hardware sin probar (TS10, TS11), las pruebas de interfaz de Mobile pendientes (TS12), el trabajo de código concentrado en un integrante, la ausencia de Sprint Planning formal y retrospectiva, los repositorios privados, las ramas sin proteger, la falta de tags y los Anexos vacíos. |
+| Retrospectiva del Sprint anterior | No se realizó. |
+| Objetivo del Sprint | Publicar Core, Web, Landing y el APK; probar el Sensor Node físico con Edge y Core; y completar el informe, las entrevistas y los videos para TB2. |
+| Capacidad planificada | 16 Story Points |
+| Suma de Story Points | 16 |
+
+#### 6.2.4.2. Aspect Leaders and Collaborators
+
+| Aspecto | Responsable | Usuario GitHub | Rol | Trabajo registrado |
+|---|---|---|---|---|
+| Hardware, Performance Report e integración final del informe | Jose Diego Bautista Rivera | `Gogotes17` | Líder de aspecto | Pruebas del Sensor Node en protoboard, sin red y enlazado con Edge. |
+| Despliegue, versiones e informe | Pedro Omar Lecca Villalobos | `leccapedro` | Líder de aspecto | Core en Render con PostgreSQL en Neon, Web en GitHub Pages contra ese Core, Landing con enlaces a la Web y al APK, publicación del APK, repositorios públicos, ramas protegidas, tags y Anexos. |
+| Pruebas de Mobile y validación | Sandro Dinklange Arevalo | `Sandro0406` | Colaborador | TS12 asignada; sin commits en el Sprint al 28/11. |
+| Prueba de interfaz de Mobile (TS12) | Diego Seijas Vasquez | `NotSeijas` | Colaborador | Prueba instrumentada del flujo de login a alertas, entregada el 29/11. |
+
+Camilla Espinoza, Diego Seijas Vasquez, Karito Dianeth Medina Chocce y Jhoan Darner Janampa Gutierrez no registran commits en los repositorios del 14 al 28 de noviembre.
+
+#### 6.2.4.3. Sprint Backlog 4
+
+El Sprint 4 retoma las historias del Sprint 3 que dependían del hardware o quedaron abiertas. El trabajo de despliegue no tiene historia propia en el Product Backlog y se registra como tareas de entrega. En Jira, TS01, TS10 y TS11 se cerraron dentro del Sprint 3 (completado el 28/11) y sus subtareas físicas se agregaron a esas historias; el Sprint 4 de Jira contiene TS12. Jira no tiene el campo de estimación original, por lo que las horas solo figuran en este informe.
+
+| Historia | Alcance del Sprint | Responsable técnico | Puntos | Estado al 28/11 |
+|---|---|---|---:|---|
+| [SCRUM-23 (TS01)](https://leccapedro8.atlassian.net/browse/SCRUM-23) | Probar el firmware con el sensor físico | Jose Diego Bautista Rivera | 5 | Finalizado en Jira el 27/11. |
+| [SCRUM-42 (TS10)](https://leccapedro8.atlassian.net/browse/SCRUM-42) | Montar y validar el Sensor Node físico | Jose Diego Bautista Rivera | 5 | Finalizado en Jira el 27/11. |
+| [SCRUM-43 (TS11)](https://leccapedro8.atlassian.net/browse/SCRUM-43) | Registrar el nodo físico en Edge | Jose Diego Bautista Rivera | 3 | Finalizado en Jira el 27/11. |
+| [SCRUM-41 (TS12)](https://leccapedro8.atlassian.net/browse/SCRUM-41) | Automatizar las pruebas de la aplicación móvil | Sandro Dinklange Arevalo | 3 | Pendiente la prueba de interfaz del flujo de login a alertas. |
+| **Total** | **4 historias** | | **16** | |
+
+**Engineering Tasks del Sprint 4**
+
+Como en el Sprint 3, las horas se estimaron después a partir del alcance de cada commit. El cierre es la fecha del commit que entregó la tarea.
+
+| Historia | Tarea | Responsable | Horas estimadas | Inicio | Cierre | Estado |
+|---|---|---|---:|---|---|---|
+| Entrega TB2 | Core en Render con PostgreSQL en Neon y CORS para la Web publicada | Pedro Omar Lecca Villalobos | 6 | 14/11 | 18/11 | Done |
+| Entrega TB2 | Build de la Web en GitHub Pages apuntando al Core público | Pedro Omar Lecca Villalobos | 3 | 18/11 | 18/11 | Done |
+| Entrega TB2 | Landing con enlaces a la Web y al APK, y envío de la solicitud de piloto al Core | Pedro Omar Lecca Villalobos | 4 | 18/11 | 18/11 | Done |
+| Entrega TB2 | Publicar el APK desde la CI al crear un tag de versión (v0.3.0) | Pedro Omar Lecca Villalobos | 3 | 18/11 | 18/11 | Done |
+| Entrega TB2 | Repositorios públicos, `main` por defecto, ramas protegidas, tags y Anexos | Pedro Omar Lecca Villalobos | 4 | 18/11 | 18/11 | Done |
+| Entrega TB2 | Verificar la solicitud de piloto en producción y mejorar el aviso de envío | Pedro Omar Lecca Villalobos | 3 | 24/11 | 24/11 | Done |
+| SCRUM-23 (TS01) / SCRUM-42 (TS10) | Montar el nodo en protoboard y validar lecturas, LEDs y pulsador sin red | Jose Diego Bautista Rivera | 4 | 14/11 | 24/11 | Done |
+| SCRUM-43 (TS11) | Enlazar el nodo con Edge por Wi-Fi en una red dedicada | Jose Diego Bautista Rivera | 4 | 24/11 | 26/11 | Done |
+| SCRUM-43 (TS11) | Llevar las lecturas del nodo físico hasta Core | Jose Diego Bautista Rivera | 3 | 28/11 | 29/11 | Done |
+| SCRUM-23 (TS01) | Comparar el DHT22 con un termómetro de referencia | Jose Diego Bautista Rivera | 2 | 28/11 | — | To Do |
+| SCRUM-41 (TS12) | Pruebas de interfaz del flujo de login a alertas | Diego Seijas Vasquez | 8 | 29/11 | 29/11 | Done |
+| Entrega TB2 | Registrar el Sprint 4 en el informe | Pedro Omar Lecca Villalobos | 3 | 28/11 | 28/11 | Done |
+| **Total** | **12 tareas** | | **47** | | | |
+
+![Backlog de Jira con el Sprint 4 activo](../assets/img/chapter-6/sprint-4/jira-sprint4-backlog.png)
+
+*Figura. Backlog de Jira con el Sprint 4 activo, su objetivo y US06 pendiente en el Product Backlog. Jira registra como inicio real el 28/11, fecha en que se cerró el Sprint 3 en el tablero.*
+
+La notificación dirigida por SMS o WhatsApp (US04, escenario 2) y el escalamiento de alertas no reconocidas (US06, 5 SP) no forman parte del incremento. Su implementación requiere definir los destinatarios por zona, el canal, el tiempo máximo antes de escalar y el costo del proveedor de mensajería, criterios que el equipo no fijó durante el proyecto. Las alertas se consultan en la Web y en la aplicación móvil, y el servicio externo integrado es ThingSpeak, al que Edge publica las lecturas. US06 permanece en el Product Backlog, fuera del Sprint 4. En consecuencia, la Hipótesis 3 se valida en la visualización de alertas y no en su notificación.
+
+#### 6.2.4.4. Development Evidence for Sprint Review
+
+| Repositorio | Commit | Autor | Fecha | Mensaje |
+|---|---|---|---|---|
+| `machineguard-core-api` | `891b495` | Pedro Lecca | 18/11 | `feat(deploy): allow Web origin CORS and Render blueprint` |
+| `machineguard-web` | `1570ab6` | Pedro Lecca | 18/11 | `feat(deploy): point Pages build to public Core API` |
+| `machineguard-web` | `ef7d3a9` | Pedro Lecca | 18/11 | `fix(ci): quote Pages API URL step` |
+| `MachineGuard-LandingPage` | `f0aa2db` | Pedro Lecca | 18/11 | `feat(landing): link web and Android apps and send pilot requests to Core` |
+| `MachineGuard-LandingPage` | `e89e6ea` | Pedro Lecca | 24/11 | `fix(pilot): improve submission feedback` |
+| `machineguard-mobile` | `96f03dc` | Pedro Lecca | 18/11 | `ci: publish APK release on version tags` |
+| `machineguard-embedded` | `0c70048` | Jose Diego Bautista | 24/11 | `docs(hardware): record first physical bench test without network` |
+| `machineguard-embedded` | `164fc2a` | Jose Diego Bautista | 26/11 | `docs(hardware): record physical node link with Edge on a dedicated bench network` |
+| `machineguard-embedded` | `4532890` | Jose Diego Bautista | 26/11 | `docs(hardware): add photo of the physical node linked to Edge` |
+| `machineguard-mobile` | `f231860` | Diego Seijas | 29/11 | `test(ui): add login to alerts flow test (TS12)` |
+| `machineguard-embedded` | `d753b6c` | Jose Diego Bautista | 29/11 | `docs(hardware): record physical node delivery to Core through Edge` |
+
+El 18/11 se crearon los tags `v0.3.0` en Core, Web, Mobile y Landing, y `v0.3.0` y `v0.3.1` en el informe. Edge y Embedded conservan su `v0.3.0` del 07/11. El firmware no cambió en este Sprint: el nodo físico usa el mismo código probado en simulación.
+
+#### 6.2.4.5. Testing Suite Evidence for Sprint Review
+
+| Verificación | Resultado |
+|---|---|
+| Sensor Node sin red (24/11) | Lecturas del DHT22, cuatro LEDs y pulsador correctos con el firmware. El buzzer no se conectó. [Banco físico](https://github.com/MachineGuard/machineguard-embedded/blob/develop/docs/banco-fisico.md) |
+| Sensor Node con Edge (26/11) | Nodo `ESP32-BANCO-01` en línea en Edge; una lectura calibrada cada 10 s, guardada localmente y pendiente de entrega porque no había Core configurado. |
+| Solicitud de piloto en producción (24/11) | Core respondió `202 Accepted` y el reenvío con el mismo correo devolvió la solicitud existente (6.2.3.8). |
+| Mobile | Sin cambios de código de la aplicación desde AV2; la CI del tag `v0.3.0` construyó el APK publicado. |
+| Prueba de interfaz de Mobile, TS12 (29/11) | `LoginToAlertsFlowTest`: 2 de 2 pruebas aprobadas en un emulador Pixel 7 con Android 16 (API 36). La prueba abre la app real contra un servidor simulado en el dispositivo: con credenciales válidas llega al dashboard y a la alerta de severidad alta de la zona; con credenciales incorrectas sigue en el login y muestra el error. No se ejecutó contra el Core publicado. Se ejecuta con `./gradlew connectedDebugAndroidTest -PapiBaseUrl=http://localhost:8089`; la CI de Mobile no la corre porque requiere un emulador. |
+| Sensor Node hasta Core (29/11) | Edge entregó a Core en Render las lecturas de `ESP32-BANCO-01` con una credencial de gateway emitida por el administrador de la organización demo. En la base de datos de Core se verificaron, por variable, las 41 lecturas del 26/11 con su hora original y 117 de la prueba al corte de las 21:43, sin duplicados ni pérdidas en Edge. [Entrega a Core](https://github.com/MachineGuard/machineguard-embedded/blob/develop/docs/banco-fisico.md#entrega-a-core) |
+| Limitaciones de la prueba física | El nodo estuvo encendido antes que Edge: descartó 131 lecturas por llenar su cola en memoria, y 60 lecturas en cola recibieron la hora de llegada a Edge porque el nodo no tiene NTP. El DHT22 no se comparó con un termómetro de referencia porque no había uno disponible. |
+
+#### 6.2.4.6. Execution Evidence for Sprint Review
+
+Las capturas del nodo enlazado con Edge y de la solicitud de piloto en producción están en 6.2.3.6 y 6.2.3.8.
+
+El 29 de noviembre de 2026 se recorrió la versión publicada: la Landing en GitHub Pages y la Web conectada a Core en Render. Las lecturas son sintéticas. Se enviaron al endpoint de ingesta del gateway (`POST /api/v1/measurements/batch`) con una credencial de gateway emitida por el administrador de la organización demo, el mismo camino que usa Edge. Almacén seco B recibió valores dentro de rango y Cámara fría A superó su límite de 8 °C.
+
+| | |
+|:---:|:---:|
+| ![Landing publicada](../assets/img/chapter-6/sprint-4/landing-01-hero.png) | ![Formulario de solicitud de piloto](../assets/img/chapter-6/sprint-4/landing-05-piloto.png) |
+| *Figura. Landing publicada en GitHub Pages.* | *Figura. Formulario de solicitud de piloto, con Términos y Privacidad.* |
+| ![Panel ambiental con una zona normal y otra fuera de rango](../assets/img/chapter-6/sprint-4/web-01-dashboard.png) | ![Detalle de Cámara fría A](../assets/img/chapter-6/sprint-4/web-02-zona-detalle.png) |
+| *Figura. Panel ambiental: Almacén seco B normal, Cámara fría A fuera de rango y 3 de 3 nodos activos.* | *Figura. Detalle de Cámara fría A con la última lectura, el rango seguro y sus nodos.* |
+| ![Listado de alertas](../assets/img/chapter-6/sprint-4/web-03-alertas.png) | ![Incidente abierto](../assets/img/chapter-6/sprint-4/web-04-incidente-abierto.png) |
+| *Figura. Alertas por zona y estado.* | *Figura. Incidente abierto: no se puede resolver mientras la zona siga fuera de rango.* |
+| ![Incidente resuelto con su línea de tiempo](../assets/img/chapter-6/sprint-4/web-05-incidente-resuelto.png) | ![Historial de mediciones](../assets/img/chapter-6/sprint-4/web-06-historial.png) |
+| *Figura. Incidente resuelto: alerta, reconocimiento, acción correctiva y resolución, cada uno con su hora.* | *Figura. Historial de mediciones de Cámara fría A del 29/11.* |
+
+![Reportes de excursiones](../assets/img/chapter-6/sprint-4/web-07-reportes.png)
+
+*Figura. Reportes: excursión en curso de Cámara fría A con su pico y su límite.*
+
+Ese mismo día, el Sensor Node físico envió sus lecturas a través de Edge y la Web publicada las mostró en la zona Muelle de carga, punto Banco físico. Estas lecturas son reales: unos 30,5–30,9 °C y 72–76 % de humedad relativa en el banco de pruebas.
+
+| | |
+|:---:|:---:|
+| ![Sensor Node físico durante la entrega a Core](../assets/img/chapter-6/sprint-4/nodo-fisico-core.jpg) | ![Panel con Muelle de carga recibiendo lecturas del nodo físico](../assets/img/chapter-6/sprint-4/web-08-nodo-panel.png) |
+| *Figura. Sensor Node en protoboard durante la entrega a Core, 29/11/2026.* | *Figura. Panel ambiental: Muelle de carga en estado normal con la lectura del nodo físico, 1 nodo en línea.* |
+| ![Detalle de Muelle de carga](../assets/img/chapter-6/sprint-4/web-09-nodo-detalle.png) | ![Historial de mediciones del nodo físico](../assets/img/chapter-6/sprint-4/web-10-nodo-historial.png) |
+| *Figura. Detalle de Muelle de carga: hora de captura y de recepción de la última lectura.* | *Figura. Historial de Muelle de carga del 29/11 de 21:30 a 21:50: 312 mediciones del punto Banco físico.* |
+
+[COMPLETAR: enlace al video de navegación]
+
+#### 6.2.4.7. Services Documentation Evidence for Sprint Review
+
+No se agregaron ni cambiaron endpoints en este Sprint. El único cambio de Core es la configuración de CORS para el origen de la Web publicada. El contrato vigente es el de 6.2.3.7.
+
+#### 6.2.4.8. Software Deployment Evidence for Sprint Review
+
+El despliegue de este Sprint se describe en 6.2.3.8: Landing y Web en GitHub Pages, Core en Render con PostgreSQL en Neon y el APK en la versión `v0.3.0` de GitHub Releases. Edge sigue ejecutándose en una laptop que actúa como gateway, en la red del banco de pruebas.
+
+#### 6.2.4.9. Team Collaboration Insights during Sprint
+
+Commits por integrante y repositorio del 14 al 28 de noviembre de 2026, en `develop` y sin merges:
+
+| Integrante | Core | Edge | Web | Embedded | Mobile | Landing | Informe | Total |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| Pedro Omar Lecca Villalobos | 1 | — | 2 | — | 1 | 2 | 11 | 17 |
+| Jose Diego Bautista Rivera | — | — | — | 3 | — | — | — | 3 |
+
+Los demás integrantes no registran commits en este periodo. El 29/11, fuera de ese corte, Diego Seijas Vasquez entregó la prueba de interfaz de TS12 en `machineguard-mobile` (commit `f231860`). [COMPLETAR: aportes fuera de Git, como entrevistas, videos o pruebas]
+
+**Retrospectiva del Sprint 4**
+
+Como la planificación, la retrospectiva se hizo por el grupo de WhatsApp del equipo, sin reunión formal. Diego Seijas Vasquez la redactó el 29/11/2026 a partir de los commits, el tablero de Jira, el reparto del 18/11 y la evaluación de AV2.
+
+| Campo | Registro |
+|---|---|
+| Fecha y asistentes | 29/11/2026, por el grupo de WhatsApp del equipo. Redactó Diego Seijas Vasquez. |
+| Qué funcionó | Se atendió la mayoría de las observaciones de AV2: Core se publicó en Render, la Web y la Landing en GitHub Pages y el APK en GitHub Releases; los repositorios pasaron a públicos, con ramas protegidas, tags SemVer y Anexos completos. El Sensor Node físico se probó sin red y enlazado con Edge, con su evidencia en `machineguard-embedded`. El reparto del 18/11 asignó un responsable a cada tarea. El informe se trabajó en ramas cortas desde `develop`, lo que permitió integrar los aportes por separado. |
+| Qué mejorar | El trabajo de código siguió concentrado en dos integrantes hasta el 28/11, como ya había observado el docente en AV2, y los demás aportes se entregaron el último día. TS12 estaba asignada desde el 10/11 y seguía en To Do al 28/11; la completó otro integrante el 29/11. La planificación y la retrospectiva se hicieron por WhatsApp, sin reunión. El tablero de Jira se actualizó al final del Sprint y las horas se estimaron después, por lo que no reflejó el avance real. |
+| Acuerdos | Fijar una fecha intermedia por tarea y revisar el avance a mitad del Sprint. Avisar en el grupo cuando una tarea se bloquee, para reasignarla antes de la última semana. Registrar los aportes fuera de Git (entrevistas, videos, pruebas) cuando se hacen. Mover las tarjetas de Jira cada vez que una tarea cambia de estado. |
+
 ## 6.3. Validation Interviews
 
 ### 6.3.1. Diseño de Entrevistas
@@ -2481,6 +2643,8 @@ Preguntas principales:
 <br><br>
 
 **Link de las entrevistas:** [Entrevistas de validación MachineGuard](https://drive.google.com/file/d/1EYZ_WXwRtM_y5QOnGHrQimO58jXzuP0h/view?usp=sharing)
+
+Se registraron dos entrevistas por segmento. No se realizaron entrevistas adicionales antes de TB2, por lo que la muestra queda por debajo del rango de tres a cinco por segmento indicado en los lineamientos y sus hallazgos se consideran indicativos.
 
 ### 6.3.3. Evaluaciones según heurísticas
 
