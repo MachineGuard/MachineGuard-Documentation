@@ -2535,7 +2535,7 @@ La Landing incorpora los enlaces definitivos de YouTube para [About-the-Product]
 
 *Figura. Footer de la Landing Page con los iconos de redes sociales, los enlaces legales y el selector de idioma.*
 
-[COMPLETAR: enlace al video de navegación]
+El recorrido de navegación por la Landing Page, la Web Application y la Mobile Application publicadas está en el [video About-the-Product](https://youtu.be/7YWSDtgRXCE), descrito en la sección 6.4.
 
 #### 6.2.4.7. Services Documentation Evidence for Sprint Review
 
@@ -2555,7 +2555,7 @@ Commits por integrante y repositorio del 14 al 28 de noviembre de 2026, en `deve
 | Jose Diego Bautista Rivera | — | — | — | 3 | — | — | — | 3 |
 | Camilla Espinoza Vivas (TB2, fuera de corte) | — | — | — | — | — | 2 | 2 | 4 |
 
-Los demás integrantes no registran commits en este periodo. El 29/11, fuera de ese corte, Diego Seijas Vasquez entregó la prueba de interfaz de TS12 en `machineguard-mobile` (commit `f231860`). [COMPLETAR: aportes fuera de Git, como entrevistas, videos o pruebas]
+Los demás integrantes no registran commits en este periodo. El 29/11, fuera de ese corte, Diego Seijas Vasquez entregó la prueba de interfaz de TS12 en `machineguard-mobile` (commit `f231860`). Fuera de Git, Jhoan Darner Janampa Gutierrez publicó el video About-the-Product, narrado con Sandro Dinklange Arevalo, y Karito Dianeth Medina Chocce editó y publicó el video About-the-Team con el testimonio de los siete integrantes.
 
 **Retrospectiva del Sprint 4**
 
@@ -2808,4 +2808,24 @@ Se registraron dos entrevistas por segmento. No se realizaron entrevistas adicio
 
 Los entrevistados propusieron nuevas funcionalidades: alertas al celular y a otras personas, resumen semanal, reporte por lote, adjuntar fotos o archivos como evidencia, fecha límite y recordatorio para lotes en cuarentena, y el campo de normas en el formulario de piloto. Se registran como candidatas para el Trabajo Final.
 ## 6.4. Video About-the-Product
-> Contenido pendiente.
+
+El video About-the-Product presenta MachineGuard a sus segmentos objetivo, el Jefe de Almacén y el Encargado de Control de Calidad: el problema de detectar tarde los cambios de temperatura y humedad que dañan la mercadería, y cómo el producto lo resuelve. Recorre la versión publicada de la Landing Page, la Web Application y la Mobile Application: el estado de las zonas en el panel ambiental, las alertas por lecturas fuera de rango, la atención de incidentes con su línea de tiempo y los reportes para auditoría. Lo narran Sandro Dinklange Arevalo (Landing Page y Web Application) y Jhoan Darner Janampa Gutierrez (Mobile Application).
+
+| | |
+|---|---|
+| **Duración** | 04:23 |
+| **YouTube (incrustado en la Landing Page)** | [Ver video](https://youtu.be/7YWSDtgRXCE) |
+
+[![Video About-the-Product en la Landing Page](../assets/img/chapter-6/landing/about-the-product.png)](https://youtu.be/7YWSDtgRXCE)
+
+*Figura. Video About-the-Product integrado en la Landing Page. Haga clic en la imagen para reproducirlo.*
+
+**Pauta de secuencias**
+
+| Inicio | Fin | Sección | Narra |
+|---|---|---|---|
+| 00:00 | 00:04 | Carátula | — |
+| 00:04 | 00:58 | Landing Page: problema, funcionamiento en cuatro pasos y segmentos | Sandro Dinklange Arevalo |
+| 00:58 | 01:55 | Web Application: panel ambiental, alertas, incidentes, historial y reportes | Sandro Dinklange Arevalo |
+| 01:55 | 02:13 | Landing Page: calculadora de pérdidas, planes y equipo | Sandro Dinklange Arevalo |
+| 02:13 | 04:23 | Mobile Application: inicio de sesión, zonas, alertas y detalle de la alerta | Jhoan Darner Janampa Gutierrez |
