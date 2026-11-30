@@ -2526,18 +2526,18 @@ Commits por integrante y repositorio del 14 al 28 de noviembre de 2026, en `deve
 | Pedro Omar Lecca Villalobos | 1 | — | 2 | — | 1 | 2 | 11 | 17 |
 | Jose Diego Bautista Rivera | — | — | — | 3 | — | — | — | 3 |
 
-Los demás integrantes no registran commits en este periodo. El 29/11, fuera de ese corte, Diego Seijas Vasquez entregó la prueba de interfaz de TS12 en `machineguard-mobile` (rama `test/ui-login-alerts-flow`, commit `f231860`). [COMPLETAR: aportes fuera de Git, como entrevistas, videos o pruebas]
+Los demás integrantes no registran commits en este periodo. El 29/11, fuera de ese corte, Diego Seijas Vasquez entregó la prueba de interfaz de TS12 en `machineguard-mobile` (commit `f231860`). [COMPLETAR: aportes fuera de Git, como entrevistas, videos o pruebas]
 
 **Retrospectiva del Sprint 4**
 
-Como en la planificación, no se celebró una reunión formal. Diego Seijas Vasquez redactó esta retrospectiva el 29/11/2026 a partir del registro del Sprint (commits, Jira, el reparto del 18/11 en el grupo de WhatsApp y la evaluación de AV2), y queda pendiente de validación por el equipo.
+Como la planificación, la retrospectiva se hizo por el grupo de WhatsApp del equipo, sin reunión formal. Diego Seijas Vasquez la redactó el 29/11/2026 a partir de los commits, el tablero de Jira, el reparto del 18/11 y la evaluación de AV2.
 
 | Campo | Registro |
 |---|---|
-| Fecha y asistentes | 2026-11-29. Redacción asíncrona de Diego Seijas Vasquez sobre el registro del Sprint; sin reunión formal ni lista de asistentes. |
-| Qué funcionó | Se atendieron con entregables verificables la mayoría de las observaciones de AV2: Core publicado en Render, Web y Landing en GitHub Pages, APK en GitHub Releases, repositorios públicos, ramas protegidas, tags SemVer y Anexos completos. El Sensor Node físico se probó sin red y enlazado con Edge, con su evidencia en `machineguard-embedded`. El reparto escrito del 18/11, con un responsable por tarea, dejó claro qué le tocaba a cada integrante. Trabajar el informe en ramas cortas desde `develop` permitió integrar los aportes uno por uno. |
-| Qué mejorar | El trabajo siguió concentrado: al 28/11 solo dos integrantes registraban commits, la misma observación que hizo el docente en AV2, y el resto de aportes quedó para el último día. TS12 se asignó el 10/11 y seguía en To Do al 28/11; se entregó el 29/11 tomada por otro integrante. No hubo reunión de planificación ni de retrospectiva, también observado en AV2. Al 28/11 las lecturas del nodo físico aún no llegaban a Core y la comparación con un termómetro de referencia seguía pendiente. Jira registra el inicio real del Sprint el 28/11 y las horas se estimaron después, por lo que el tablero no reflejó el avance durante el Sprint. |
-| Acuerdos | Propuestos para validar con el equipo, aplicables al cierre de TB2 y a proyectos futuros: (1) fijar una fecha intermedia por tarea y revisar el avance a mitad del Sprint; (2) avisar en el grupo cuando una tarea está bloqueada para reasignarla antes de la última semana; (3) registrar los aportes fuera de Git (entrevistas, videos, pruebas) en el momento en que se hacen; (4) mover las tarjetas de Jira al cambiar el estado de cada tarea. |
+| Fecha y asistentes | 29/11/2026, por el grupo de WhatsApp del equipo. Redactó Diego Seijas Vasquez. |
+| Qué funcionó | Se atendió la mayoría de las observaciones de AV2: Core se publicó en Render, la Web y la Landing en GitHub Pages y el APK en GitHub Releases; los repositorios pasaron a públicos, con ramas protegidas, tags SemVer y Anexos completos. El Sensor Node físico se probó sin red y enlazado con Edge, con su evidencia en `machineguard-embedded`. El reparto del 18/11 asignó un responsable a cada tarea. El informe se trabajó en ramas cortas desde `develop`, lo que permitió integrar los aportes por separado. |
+| Qué mejorar | El trabajo de código siguió concentrado en dos integrantes hasta el 28/11, como ya había observado el docente en AV2, y los demás aportes se entregaron el último día. TS12 estaba asignada desde el 10/11 y seguía en To Do al 28/11; la completó otro integrante el 29/11. La planificación y la retrospectiva se hicieron por WhatsApp, sin reunión. El tablero de Jira se actualizó al final del Sprint y las horas se estimaron después, por lo que no reflejó el avance real. |
+| Acuerdos | Fijar una fecha intermedia por tarea y revisar el avance a mitad del Sprint. Avisar en el grupo cuando una tarea se bloquee, para reasignarla antes de la última semana. Registrar los aportes fuera de Git (entrevistas, videos, pruebas) cuando se hacen. Mover las tarjetas de Jira cada vez que una tarea cambia de estado. |
 
 ## 6.3. Validation Interviews
 
