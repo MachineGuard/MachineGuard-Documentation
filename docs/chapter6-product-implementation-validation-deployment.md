@@ -2416,8 +2416,9 @@ Jose Diego Bautista Rivera comunicó el reparto del Sprint 4 el 18 de noviembre 
 | Despliegue, versiones e informe | Pedro Omar Lecca Villalobos | `leccapedro` | Líder de aspecto | Core en Render con PostgreSQL en Neon, Web en GitHub Pages contra ese Core, Landing con enlaces a la Web y al APK, publicación del APK, repositorios públicos, ramas protegidas, tags y Anexos. |
 | Pruebas de Mobile y validación | Sandro Dinklange Arevalo | `Sandro0406` | Colaborador | TS12 asignada; sin commits en el Sprint al 28/11. |
 | Prueba de interfaz de Mobile (TS12) | Diego Seijas Vasquez | `NotSeijas` | Colaborador | Prueba instrumentada del flujo de login a alertas, entregada el 29/11. |
+| Landing Page para TB2 | Camilla Espinoza Vivas | `C7leo` | Colaborador | Portadas e integración bajo demanda de los videos de producto y equipo en YouTube, y sección de redes sociales en el footer. |
 
-Camilla Espinoza, Diego Seijas Vasquez, Karito Dianeth Medina Chocce y Jhoan Darner Janampa Gutierrez no registran commits en los repositorios del 14 al 28 de noviembre.
+Diego Seijas Vasquez, Karito Dianeth Medina Chocce y Jhoan Darner Janampa Gutierrez no registran commits en los repositorios del 14 al 28 de noviembre.
 
 #### 6.2.4.3. Sprint Backlog 4
 
@@ -2449,7 +2450,10 @@ Como en el Sprint 3, las horas se estimaron después a partir del alcance de cad
 | SCRUM-23 (TS01) | Comparar el DHT22 con un termómetro de referencia | Jose Diego Bautista Rivera | 2 | 28/11 | — | To Do |
 | SCRUM-41 (TS12) | Pruebas de interfaz del flujo de login a alertas | Diego Seijas Vasquez | 8 | 29/11 | 29/11 | Done |
 | Entrega TB2 | Registrar el Sprint 4 en el informe | Pedro Omar Lecca Villalobos | 3 | 28/11 | 28/11 | Done |
-| **Total** | **12 tareas** | | **47** | | | |
+| Entrega TB2 | Incorporar portadas, reproductores de video bajo demanda y sección de redes sociales en la Landing | Camilla Espinoza Vivas | — | — | 29/11 | Done |
+| **Total** | **13 tareas** | | **47** | | | |
+
+Las 47 horas corresponden a las tareas con estimación registrada; la tarea de Landing del 29/11 no tiene estimación registrada.
 
 ![Backlog de Jira con el Sprint 4 activo](../assets/img/chapter-6/sprint-4/jira-sprint4-backlog.png)
 
@@ -2466,6 +2470,8 @@ La notificación dirigida por SMS o WhatsApp (US04, escenario 2) y el escalamien
 | `machineguard-web` | `ef7d3a9` | Pedro Lecca | 18/11 | `fix(ci): quote Pages API URL step` |
 | `MachineGuard-LandingPage` | `f0aa2db` | Pedro Lecca | 18/11 | `feat(landing): link web and Android apps and send pilot requests to Core` |
 | `MachineGuard-LandingPage` | `e89e6ea` | Pedro Lecca | 24/11 | `fix(pilot): improve submission feedback` |
+| `MachineGuard-LandingPage` | `d7b06b8` | Camilla Espinoza (`C7leo`) | 29/11 | `feat(landing): add video covers and social media section` |
+| `MachineGuard-LandingPage` | `af22eeb` | Camilla Espinoza (`C7leo`) | 29/11 | `feat(landing): integrate About-the-Product and About-the-Team videos` |
 | `machineguard-mobile` | `96f03dc` | Pedro Lecca | 18/11 | `ci: publish APK release on version tags` |
 | `machineguard-embedded` | `0c70048` | Jose Diego Bautista | 24/11 | `docs(hardware): record first physical bench test without network` |
 | `machineguard-embedded` | `164fc2a` | Jose Diego Bautista | 26/11 | `docs(hardware): record physical node link with Edge on a dedicated bench network` |
@@ -2486,6 +2492,7 @@ El 18/11 se crearon los tags `v0.3.0` en Core, Web, Mobile y Landing, y `v0.3.0`
 | Prueba de interfaz de Mobile, TS12 (29/11) | `LoginToAlertsFlowTest`: 2 de 2 pruebas aprobadas en un emulador Pixel 7 con Android 16 (API 36). La prueba abre la app real contra un servidor simulado en el dispositivo: con credenciales válidas llega al dashboard y a la alerta de severidad alta de la zona; con credenciales incorrectas sigue en el login y muestra el error. No se ejecutó contra el Core publicado. Se ejecuta con `./gradlew connectedDebugAndroidTest -PapiBaseUrl=http://localhost:8089`; la CI de Mobile no la corre porque requiere un emulador. |
 | Sensor Node hasta Core (29/11) | Edge entregó a Core en Render las lecturas de `ESP32-BANCO-01` con una credencial de gateway emitida por el administrador de la organización demo. En la base de datos de Core se verificaron, por variable, las 41 lecturas del 26/11 con su hora original y 117 de la prueba al corte de las 21:43, sin duplicados ni pérdidas en Edge. [Entrega a Core](https://github.com/MachineGuard/machineguard-embedded/blob/develop/docs/banco-fisico.md#entrega-a-core) |
 | Limitaciones de la prueba física | El nodo estuvo encendido antes que Edge: descartó 131 lecturas por llenar su cola en memoria, y 60 lecturas en cola recibieron la hora de llegada a Edge porque el nodo no tiene NTP. El DHT22 no se comparó con un termómetro de referencia porque no había uno disponible. |
+| Landing, mejoras para TB2 (29/11) | Las 16 pruebas existentes de calculadora y solicitud de piloto pasaron con `node --test tests/*.test.js`. En Chrome headless cargaron ambas portadas, no se solicitaron recursos de YouTube antes del clic y cada interacción creó su iframe sin cambiar el tamaño del contenedor. Se comprobaron las etiquetas en español y los títulos en inglés. La fachada de equipo conservó la proporción 16:9 en anchos de 1440, 768 y 375 px. Las capturas de 6.2.4.6 muestran ambos reproductores con contenido de YouTube; la de producto muestra el video en 0:06 y la de equipo en 0:00. |
 
 #### 6.2.4.6. Execution Evidence for Sprint Review
 
@@ -2517,6 +2524,17 @@ Ese mismo día, el Sensor Node físico envió sus lecturas a través de Edge y l
 | ![Detalle de Muelle de carga](../assets/img/chapter-6/sprint-4/web-09-nodo-detalle.png) | ![Historial de mediciones del nodo físico](../assets/img/chapter-6/sprint-4/web-10-nodo-historial.png) |
 | *Figura. Detalle de Muelle de carga: hora de captura y de recepción de la última lectura.* | *Figura. Historial de Muelle de carga del 29/11 de 21:30 a 21:50: 312 mediciones del punto Banco físico.* |
 
+La Landing incorpora los enlaces definitivos de YouTube para [About-the-Product](https://youtu.be/7YWSDtgRXCE) y [About-the-Team](https://youtu.be/EZKFaaHq1M0). Las siguientes capturas muestran los reproductores integrados en sus secciones.
+
+| | |
+|:---:|:---:|
+| ![About-the-Product](../assets/img/chapter-6/landing/about-the-product.png) | ![About-the-Team](../assets/img/chapter-6/landing/about-the-team.png) |
+| *Figura. Video About-the-Product integrado en la Landing Page mediante el reproductor de YouTube.* | *Figura. Video About-the-Team integrado en la sección de presentación del equipo.* |
+
+![Footer de la Landing Page](../assets/img/chapter-6/landing/footer.png)
+
+*Figura. Footer de la Landing Page con los iconos de redes sociales, los enlaces legales y el selector de idioma.*
+
 [COMPLETAR: enlace al video de navegación]
 
 #### 6.2.4.7. Services Documentation Evidence for Sprint Review
@@ -2535,6 +2553,7 @@ Commits por integrante y repositorio del 14 al 28 de noviembre de 2026, en `deve
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
 | Pedro Omar Lecca Villalobos | 1 | — | 2 | — | 1 | 2 | 11 | 17 |
 | Jose Diego Bautista Rivera | — | — | — | 3 | — | — | — | 3 |
+| Camilla Espinoza Vivas (TB2, fuera de corte) | — | — | — | — | — | 2 | 2 | 4 |
 
 Los demás integrantes no registran commits en este periodo. El 29/11, fuera de ese corte, Diego Seijas Vasquez entregó la prueba de interfaz de TS12 en `machineguard-mobile` (commit `f231860`). [COMPLETAR: aportes fuera de Git, como entrevistas, videos o pruebas]
 
