@@ -2571,6 +2571,24 @@ Actualización al 30/11/2026: con el corte extendido hasta el cierre de TB2 (14 
 
 Con este corte los siete integrantes registran commits. El código sigue concentrado en Pedro Lecca y Jose Bautista, y la mayoría de los aportes del resto llegó el 29 y el 30 de noviembre, como reconoce la retrospectiva.
 
+GitHub Insights (Contributors) muestra el aporte de cada integrante del 14 al 30 de noviembre en la rama `main` de cada repositorio, sin merges. `orraiAKBDFSK` es la cuenta de Jhoan Janampa, `Gogotes17` la de Jose Bautista, `NotSeijas` la de Diego Seijas, `C7leo` la de Camilla Espinoza, `Karito07` la de Karito Medina y `Sandro0406` la de Sandro Dinklange. Las cifras pueden diferir en uno o dos commits de la tabla anterior, que cuenta `develop`.
+
+![GitHub Insights de MachineGuard-Documentation: commits por integrante](../assets/img/chapter-6/sprint-4/insights-docs-members.png)
+
+*Figura. GitHub Insights de `MachineGuard-Documentation` (informe): commits por integrante del 14 al 30 de noviembre de 2026.*
+
+![GitHub Insights de machineguard-embedded: commits por integrante](../assets/img/chapter-6/sprint-4/insights-embedded-members.png)
+
+*Figura. GitHub Insights de `machineguard-embedded` (firmware y banco físico): commits por integrante del 14 al 30 de noviembre de 2026.*
+
+![GitHub Insights de machineguard-mobile: commits por integrante](../assets/img/chapter-6/sprint-4/insights-mobile-members.png)
+
+*Figura. GitHub Insights de `machineguard-mobile` (aplicación móvil): commits por integrante del 14 al 30 de noviembre de 2026.*
+
+![GitHub Insights de MachineGuard-LandingPage: commits por integrante](../assets/img/chapter-6/sprint-4/insights-landing-members.png)
+
+*Figura. GitHub Insights de `MachineGuard-LandingPage` (Landing Page): commits por integrante del 14 al 30 de noviembre de 2026.*
+
 **Retrospectiva del Sprint 4**
 
 Como la planificación, la retrospectiva se hizo por el grupo de WhatsApp del equipo, sin reunión formal. Diego Seijas Vasquez la redactó el 29/11/2026 a partir de los commits, el tablero de Jira, el reparto del 18/11 y la evaluación de AV2.
