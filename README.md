@@ -50,7 +50,7 @@
 | 1.9 | 29/11/2026 | Jhoan Janampa | Student Outcome de TB1, AV2 y TB2 de Jhoan Janampa (Landing Page, detalle de incidente y videos About-the-Product y About-the-Team) |
 | 1.10 | 29/11/2026 | Camilla Espinoza | Implementación y evidencia de colaboración del Sprint 4 |
 | 1.11 | 29/11/2026 | Karito Medina | Student Outcome TB2, conclusiones y video About-the-Team |
-| 2.0 | 30/11/2026 | Pedro Lecca | Entrega TB2: envío del nodo físico a Core, sección 6.4 About-the-Product, enlaces de videos en el Anexo C y Student Outcome TB2 de Pedro Lecca |
+| 2.0 | 30/11/2026 | Pedro Lecca | Entrega TB2: envío del nodo físico a Core, sección 6.4 About-the-Product y Student Outcome TB2 de Pedro Lecca |
 
 ## Project Report Collaboration Insights
 
