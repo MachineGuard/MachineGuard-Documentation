@@ -95,7 +95,7 @@ La cuenta `kisohi` tiene un solo commit (`9c8d93e`, esqueleto inicial del inform
 | Entrevistas de Needfinding (Capítulo II) | [Ver video](https://drive.google.com/file/d/13Pha_spQWC_6IIfaZfrd7LD-2FS-f7rX/view?usp=sharing) |
 | Navegación del prototipo (Capítulo V) | [Ver video](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20221c769_upc_edu_pe/IQC6PViuipT0TrUXiLQH_pu6AUBNrSC7YTR562kBo-MqL_M?e=Y3tVcr) |
 | Entrevistas de validación (Capítulo VI) | [Ver video](https://drive.google.com/file/d/1EYZ_WXwRtM_y5QOnGHrQimO58jXzuP0h/view?usp=sharing) |
-| About-the-Product | [YouTube](https://youtu.be/7YWSDtgRXCE) |
+| About-the-Product | [Clipchamp](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202323319_upc_edu_pe/IQB-9uq75RHRQYt5kAQwxbojAS7keLa2URNAmXbr686sMFY?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=DuaSTE) · [YouTube](https://youtu.be/7YWSDtgRXCE) |
 | About-the-Team | [Clipchamp](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20221c769_upc_edu_pe/IQAIa6uzU4qjTY38M9ahEznJAfdc_ERuKYI_FTgQ0Rrlm04?e=o66adz&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D) · [YouTube](https://youtu.be/EZKFaaHq1M0) |
 
 ### Anexo D. Consentimientos

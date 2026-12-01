@@ -2830,6 +2830,7 @@ El video About-the-Product presenta MachineGuard a sus segmentos objetivo, el Je
 | | |
 |---|---|
 | **Duración** | 04:23 |
+| **Microsoft Stream/Clipchamp** | [Ver video](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202323319_upc_edu_pe/IQB-9uq75RHRQYt5kAQwxbojAS7keLa2URNAmXbr686sMFY?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=DuaSTE) |
 | **YouTube (incrustado en la Landing Page)** | [Ver video](https://youtu.be/7YWSDtgRXCE) |
 
 [![Video About-the-Product en la Landing Page](../assets/img/chapter-6/landing/about-the-product.png)](https://youtu.be/7YWSDtgRXCE)
