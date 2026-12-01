@@ -108,6 +108,8 @@ En Wokwi se comprobó el arranque del firmware, la sincronización horaria por N
 
 Actualización al 26/11/2026: en el banco físico se comprobaron las lecturas del DHT22, los LEDs, el pulsador y el envío de lecturas a Edge por Wi-Fi, con fotografía y registros. Quedan pendientes la calibración contra un termómetro de referencia y la entrega a Core. [Banco físico](https://github.com/MachineGuard/machineguard-embedded/blob/develop/docs/banco-fisico.md)
 
+Actualización al 29/11/2026: el nodo físico entregó sus lecturas a Core en Render a través de Edge, con una credencial de gateway (TS11, sección 6.2.4.6). Queda pendiente la calibración contra un termómetro de referencia (TS01).
+
 ### Anexo F. Videos de Exposiciones
 
 | Entrega | Exposición |
