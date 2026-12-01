@@ -97,7 +97,7 @@ La cuenta `kisohi` tiene un solo commit (`9c8d93e`, esqueleto inicial del inform
 | Entrevistas de validación (Capítulo VI) | [Ver video](https://drive.google.com/file/d/1EYZ_WXwRtM_y5QOnGHrQimO58jXzuP0h/view?usp=sharing) |
 | About-the-Product | [YouTube](https://youtu.be/7YWSDtgRXCE) |
 | About-the-Team | [Clipchamp](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20221c769_upc_edu_pe/IQAIa6uzU4qjTY38M9ahEznJAfdc_ERuKYI_FTgQ0Rrlm04?e=o66adz&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D) · [YouTube](https://youtu.be/EZKFaaHq1M0) |
-| Exposiciones | Pendiente |
+| Exposición TB2 | [Ver video](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202310949_upc_edu_pe/IQD_CE_JnybDTbcFNCFKCsCoATiyS02-bOivlUksyNN1FGA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=7Oogg5) |
 
 ### Anexo D. Consentimientos
 
