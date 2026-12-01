@@ -32,6 +32,23 @@ Los resultados del Sensor Node corresponden a pruebas de simulación en Wokwi. S
 
 Se entrevistó a dos participantes por segmento. Para alcanzar el mínimo de tres, se requiere una entrevista adicional con un Jefe de Almacén y otra con un Encargado de Control de Calidad. Los [Anexos](bibliografia-anexos.md#anexos) consignan los consentimientos y videos pendientes de incorporación.
 
+#### Conclusiones del Trabajo Final (TB2)
+
+**Frente al Problem Statement.** Al cierre del Sprint 4, MachineGuard cubre el recorrido completo que planteamos: una lectura fuera de rango genera una alerta, el operador la reconoce desde la Web Application o la Mobile Application, registra la acción correctiva y solo puede resolver el incidente cuando la zona vuelve al rango seguro. Esto responde al problema de las rondas manuales y de la reacción tardía. El criterio de éxito del Problem Statement (atender alertas en menos de 5 minutos y renovar la suscripción) todavía no se puede afirmar: los Business Goals BG01 a BG04 no se midieron con usuarios reales, y el ahorro que estimaron los entrevistados y el de la calculadora de la Landing Page siguen siendo supuestos, no resultados medidos.
+
+**Frente a las Hypotheses.** H1 (Nodos IoT) quedó validada en banco: el nodo ESP32 + DHT22 mide cada 10 segundos y sus lecturas llegan a Core, con un costo del núcleo de S/ 42,50, dentro del rango de S/ 35 a 50 del modelo de negocio. H2 (Edge) quedó validada: calibra, guarda en buffer y reenvía sin duplicar lecturas. H3 (Alertas) es parcial: las alertas se consultan en Web y Mobile, pero la notificación al celular y el escalamiento (US06) no se implementaron porque el equipo no definió destinatarios, canal, tiempo de escalamiento ni costo del proveedor. H4 (API para ERP) sigue pendiente: la API con JWT está disponible, pero no se probó con un ERP real y ningún entrevistado mencionó esa necesidad.
+
+**Frente a la validación.** Las cuatro entrevistas (dos por segmento) permitieron corregir el diseño: se agregó la línea de tiempo con autor, fecha y hora, y el motivo visible cuando un incidente no se puede resolver. También mostraron que el Ubiquitous Language debe contrastarse con el vocabulario del usuario (por ejemplo, «excursión» frente a «desviación»). No se alcanzó el mínimo de tres entrevistas por segmento, y esto queda declarado en la sección 6.3.2.
+
+**Frente al proceso.** Landing Page, Web Application y Core API quedaron desplegados públicamente, y el APK v0.3.0 está publicado en GitHub Releases, con lo que se atendieron las observaciones de AV2. La calidad se sostuvo con GitFlow, ramas protegidas, tags SemVer y CI en cada Pull Request (116 pruebas en Web, 114 en Mobile, BDD en Core y Edge y pruebas nativas del firmware). La lección del equipo se repite desde el Sprint 2: las entregas en paralelo solo encajan cuando los contratos se acuerdan primero, y declarar por escrito lo que no se probó da más credibilidad que presentarlo como completo.
+
+#### Recomendaciones para el roadmap
+
+- **Notificación y escalamiento (US06):** definir destinatarios por zona, canal (SMS o WhatsApp), tiempo máximo antes de escalar y costo, y recién entonces medir BG01.
+- **Sensor Node:** completar TLS, NTP y memoria NVS en el hardware, y contrastar la calibración del DHT22 con un termómetro de referencia.
+- **Validación:** realizar una tercera entrevista por segmento, incluir tareas sobre la Mobile Application y preguntar explícitamente por la integración con ERP antes de invertir más en la API pública.
+- **Piloto real:** registrar solicitudes de piloto de usuarios reales y medir BG01 a BG04, excluyendo las solicitudes sintéticas de verificación.
+
 ### Recomendaciones para el Trabajo Final
 
 - **Acordar con el equipo el alcance de la notificación externa y del escalamiento (US06)** antes de implementarlos. Medir el tiempo entre la alerta y su reconocimiento cuando exista el flujo acordado para evaluar la Hipótesis 3 y BG01.
@@ -55,4 +72,27 @@ Las recomendaciones siguientes corresponden a la versión AV1 y se mantienen com
 
 ## Video About-the-Team
 
-> Contenido pendiente. El video aún no se ha grabado.
+El video About-the-Team presenta al equipo MachineGuard y reúne el testimonio ante cámara de cada integrante, quien describe las actividades que realizó en el proyecto, el logro del Student Outcome y las competencias que desarrolló, tanto en el trabajo técnico (Core, Edge, Web, Mobile y Sensor Node) como en la colaboración con GitFlow, Jira y CI en GitHub. El video abre con una carátula y continúa con los siete testimonios en el orden indicado en la pauta de secuencias.
+
+| | |
+|---|---|
+| **Duración** | 08:55 |
+| **Microsoft Stream/Clipchamp** | [Ver video](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20221c769_upc_edu_pe/IQAIa6uzU4qjTY38M9ahEznJAfdc_ERuKYI_FTgQ0Rrlm04?e=o66adz&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D) |
+| **YouTube (incrustado en la Landing Page)** | [Ver video](https://youtu.be/EZKFaaHq1M0) |
+
+[![Captura del video About-the-Team](../assets/img/chapter-6/about-the-team.png)](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20221c769_upc_edu_pe/IQAIa6uzU4qjTY38M9ahEznJAfdc_ERuKYI_FTgQ0Rrlm04?e=o66adz&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
+
+*Figura. Captura del video About-the-Team en Microsoft Stream/Clipchamp. Haga clic en la imagen para reproducirlo.*
+
+**Pauta de secuencias**
+
+| Inicio | Fin | Sección |
+|---|---|---|
+| 00:00:00 | 00:00:05 | Carátula |
+| 00:00:06 | 00:01:10 | Testimonio: Espinoza Vivas, Camilla Leonor |
+| 00:01:11 | 00:02:15 | Testimonio: Lecca Villalobos, Pedro Omar |
+| 00:02:16 | 00:03:14 | Testimonio: Seijas Vasquez, Diego |
+| 00:03:15 | 00:04:45 | Testimonio: Janampa Gutierrez, Jhoan Darner |
+| 00:04:46 | 00:05:41 | Testimonio: Dinklange Arevalo, Sandro Ernesto |
+| 00:05:42 | 00:07:55 | Testimonio: Medina Chocce, Karito Dianeth |
+| 00:07:56 | 00:08:55 | Testimonio: Bautista Rivera, Jose Diego |
