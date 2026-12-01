@@ -2557,6 +2557,20 @@ Commits por integrante y repositorio del 14 al 28 de noviembre de 2026, en `deve
 
 Los demás integrantes no registran commits en este periodo. El 29/11, fuera de ese corte, Diego Seijas Vasquez entregó la prueba de interfaz de TS12 en `machineguard-mobile` (commit `f231860`). Fuera de Git, Jhoan Darner Janampa Gutierrez publicó el video About-the-Product, narrado con Sandro Dinklange Arevalo, y Karito Dianeth Medina Chocce editó y publicó el video About-the-Team con el testimonio de los siete integrantes.
 
+Actualización al 30/11/2026: con el corte extendido hasta el cierre de TB2 (14 al 30 de noviembre, en `develop` y sin merges):
+
+| Integrante | Core | Edge | Web | Embedded | Mobile | Landing | Informe | Total |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| Pedro Omar Lecca Villalobos | 1 | — | 3 | 1 | 1 | 2 | 27 | 35 |
+| Jose Diego Bautista Rivera | — | — | — | 6 | — | — | — | 6 |
+| Camilla Leonor Espinoza Vivas | — | — | — | — | — | 2 | 2 | 4 |
+| Karito Dianeth Medina Chocce | — | — | — | — | — | — | 4 | 4 |
+| Diego Seijas Vasquez | — | — | — | — | 1 | — | 2 | 3 |
+| Sandro Ernesto Dinklange Arevalo | — | — | — | — | — | — | 3 | 3 |
+| Jhoan Darner Janampa Gutierrez | — | — | — | — | — | — | 1 | 1 |
+
+Con este corte los siete integrantes registran commits. El código sigue concentrado en Pedro Lecca y Jose Bautista, y la mayoría de los aportes del resto llegó el 29 y el 30 de noviembre, como reconoce la retrospectiva.
+
 **Retrospectiva del Sprint 4**
 
 Como la planificación, la retrospectiva se hizo por el grupo de WhatsApp del equipo, sin reunión formal. Diego Seijas Vasquez la redactó el 29/11/2026 a partir de los commits, el tablero de Jira, el reparto del 18/11 y la evaluación de AV2.
@@ -2810,6 +2824,8 @@ Los entrevistados propusieron nuevas funcionalidades: alertas al celular y a otr
 ## 6.4. Video About-the-Product
 
 El video About-the-Product presenta MachineGuard a sus segmentos objetivo, el Jefe de Almacén y el Encargado de Control de Calidad: el problema de detectar tarde los cambios de temperatura y humedad que dañan la mercadería, y cómo el producto lo resuelve. Recorre la versión publicada de la Landing Page, la Web Application y la Mobile Application: el estado de las zonas en el panel ambiental, las alertas por lecturas fuera de rango, la atención de incidentes con su línea de tiempo y los reportes para auditoría. Lo narran Sandro Dinklange Arevalo (Landing Page y Web Application) y Jhoan Darner Janampa Gutierrez (Mobile Application).
+
+**Testimonio de validación:** en la entrevista de validación del Segmento 1 (6.3.2, entrevista #1), Javier Martinez Sosa, Jefe de Almacén, consideró que el diseño del Landing Page fue claro y profesional y destacó que en la aplicación todo resulta claro y conciso, con colores acordes a cada estado. El video no muestra este testimonio en pantalla.
 
 | | |
 |---|---|
